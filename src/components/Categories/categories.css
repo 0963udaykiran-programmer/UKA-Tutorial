@@ -1,0 +1,36 @@
+.custom-card{
+    border-radius: 15px;
+}
+
+.custom-table thead{
+    background-color: #733404;
+    color: white;
+}
+
+.custom-table th,
+.custom-table td{
+    padding: 15px;
+    vertical-align: middle;
+}
+
+.custom-table tbody tr{
+    transition: 0.3s;
+}
+
+.custom-table tbody tr:hover{
+    background-color: #f1f5ff;
+}
+
+.action-icon{
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.action-icon:hover{
+    transform: scale(1.2);
+}
+
+.page-link{
+    cursor: pointer;
+}

@@ -1,0 +1,65 @@
+.admin-layout{
+    min-height: 100vh;
+    background-color: #f4f7fc;
+}
+
+.sidebar{
+    width: 260px;
+    background-color: #181824;
+    color: white;
+}
+
+.admin-profile{
+    background-color: rgba(255,255,255,0.05);
+}
+
+.sidebar-menu .nav-link{
+    color: #d1d1d1;
+    padding: 12px 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.sidebar-menu .nav-link:hover{
+    background-color: #2d2d44;
+    color: white;
+}
+
+.active-menu{
+    background-color: #0d6efd;
+    color: white !important;
+}
+
+.main-content{
+    background-color: #f8f9fa;
+}
+
+.top-header{
+    background-color: white;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.search-box{
+    width: 300px;
+    border-radius: 10px;
+}
+
+.notification-badge{
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: red;
+    color: white;
+    font-size: 10px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card{
+    border-radius: 15px;
+}

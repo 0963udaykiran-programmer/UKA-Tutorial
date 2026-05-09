@@ -1,0 +1,41 @@
+.login-page{
+    background: linear-gradient(to right, #f8f9fa, #eef4ff);
+}
+
+.login-card{
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.nav-pills .nav-link{
+    border-radius: 10px;
+    font-weight: 600;
+    color: #495057;
+    transition: 0.3s;
+}
+
+.nav-pills .nav-link.active{
+    background-color: #0d6efd;
+}
+
+.nav-pills .nav-link:hover{
+    background-color: #e9ecef;
+}
+
+.feature-box{
+    text-align: center;
+    background-color: white;
+    padding: 15px;
+    border-radius: 15px;
+    min-width: 120px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.feature-box:hover{
+    transform: translateY(-5px);
+}
+
+.card{
+    backdrop-filter: blur(10px);
+}

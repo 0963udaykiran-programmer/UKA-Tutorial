@@ -1,0 +1,55 @@
+.custom-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+}
+
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.custom-table thead {
+    background-color: #733404;
+    color: white;
+}
+
+.custom-table th,
+.custom-table td {
+    padding: 15px;
+    border-bottom: 1px solid #dee2e6;
+    text-align: left;
+}
+
+.custom-table tbody tr {
+    transition: 0.3s;
+}
+
+.custom-table tbody tr:hover {
+    background-color: #b1c1ea;
+    cursor: pointer;
+}
+
+.custom-table td {
+    color: #495057;
+    font-weight: 500;
+}
+
+.action-icon {
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.action-icon:hover {
+    transform: scale(1.2);
+}
+
+.page-link {
+    color: #0d6efd;
+    cursor: pointer;
+}
+
+.page-link:hover {
+    background-color: #0d6efd;
+    color: white;
+}

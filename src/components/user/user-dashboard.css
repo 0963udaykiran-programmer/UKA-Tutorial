@@ -1,0 +1,17 @@
+.card {
+    border-radius: 15px;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
+.menu-item{
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.menu-item:hover{
+    color: #0d6efd;
+}
